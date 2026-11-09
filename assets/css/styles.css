@@ -2869,6 +2869,70 @@ max-height: 100px;
     position: relative;
 }
 
+.Slip__Meta__Venue {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    /* Recessed track look to anchor the bottom of the card */
+    background-color: #f8fafc; 
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    /* Rounds the bottom corners of the 300px card */
+    border-radius: 0 0 16px 16px; 
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+    font-family: 'Oswald', sans-serif;
+}
+
+/* Crisp, pill-shaped icon container with an athletic pop of color */
+.Venue__Icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: #ffffff;
+    color: #e17055; /* Primary Accent: Burnt Orange */
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    flex-shrink: 0;
+    font-size: 14px;
+}
+
+/* Stacking details allows for graceful text truncation on narrow mobile screens */
+.Venue__Details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+    min-width: 0; /* Critical for text-overflow to work in flex child */
+}
+
+.Venue__Name {
+    font-size: 11px;
+    font-weight: 700;
+    color: #2d3436; /* Near Black */
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.Venue__Location {
+    font-size: 10px;
+    font-weight: 500;
+    color: #636e72; /* Slate Gray */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
 .Broadcast-Badge {
   display: flex;
   align-items: center;

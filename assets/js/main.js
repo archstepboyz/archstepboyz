@@ -2410,6 +2410,16 @@ window.switchPick = switchPick;
                     </div>
                     <div class="Consensus-Badge"> <i class="fa-solid fa-check"></i></div>
                 </div>
+                <div class="Slip__Meta__Venue">
+                  <div class="Venue__Icon">
+<!-- <svg xmlns="http://w3.org" viewBox="0 0 600 32" width="100%" height="32"><defs><style>@import url('https://googleapis.com'); text { font-family: 'Oswald', sans-serif; font-size: 10px; fill: #000000; text-transform: uppercase; } .stadium-icon path, .stadium-icon rect, .stadium-icon ellipse { fill: none; stroke: #000000; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }</style></defs><g class="stadium-icon" transform="translate(6, 4) scale(0.045)"><rect x="190" y="65" width="132" height="55" rx="6"/><path d="M 256 120 L 256 148"/><path d="M 96 60 L 35 85 L 96 110 Z"/><path d="M 96 110 L 96 182"/><path d="M 416 60 L 477 85 L 416 110 Z"/><path d="M 416 110 L 416 182"/><ellipse cx="256" cy="205" rx="131" ry="28"/><path d="M 25 200 A 231 54 0 0 1 487 200 L 487 380 A 231 54 0 0 1 25 380 Z"/><path d="M 25 200 A 231 54 0 0 0 487 200"/><path d="M 25 290 A 231 54 0 0 0 487 290"/><path d="M 216 427 L 216 385 L 296 385 L 296 427"/></g></svg> -->
+                  <i class="ph-fill ph-map-pin"></i> 
+                </div>
+                <div class="Venue__Details">
+                  <span class="Venue__Name">${game.arena}</span>
+                  <span class="Venue__Location">${game.location}</span>
+                </div>
+              </div>
             </div>
             `;
         }
@@ -3904,6 +3914,21 @@ window.showLoneWolfDisplay = showLoneWolfDisplay;
                 question: "UConn #23",
                 answer: "Jay.",
                 image: "https://a.espncdn.com/combiner/i?img=/i/headshots/mens-college-basketball/players/full/4895753.png&amp;w=350&amp;h=254",
+            },
+            {
+                question: "UConn #24",
+                answer: "🏳️‍🌈",
+                image: "https://a.espncdn.com/combiner/i?img=/i/headshots/mens-college-basketball/players/full/5196916.png&amp;w=350&amp;h=254",
+            },
+            {
+                question: "Kentucky #22",
+                answer: "🤰",
+                image: "https://a.espncdn.com/combiner/i?img=/i/headshots/mens-college-basketball/players/full/4848637.png&amp;w=350&amp;h=254",
+            },
+            {
+                question: "UCLA #3",
+                answer: "Eric Dailey Jr.",
+                image: "https://vault.demo.pactsafe.io/s/739dc29b-43da-4524-98c5-d167e8d916ce/assets/N1T3BPHos.png",
             },
         ];
 
